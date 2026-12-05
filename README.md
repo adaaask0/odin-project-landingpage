@@ -1,7 +1,7 @@
 # odin-project-landingpage
 This is a project activity from The Odin Project building a landing page after learning HTML/CSS fundamentals
 
-The following guidelines were presented as per [Landing Page Layout](./landing-page-layout.png) and the following cosmetics:
+The following guidelines were presented as per [Landing Page Layout](./images/landing-page-layout.png) and the following cosmetics:
 
 ## Cosmetics: 
 

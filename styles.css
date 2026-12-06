@@ -37,9 +37,6 @@ button {
     max-width: 1000px;
     margin: 0 auto;
     display: flex;
-    flex-flow: row wrap;
-    justify-content: space-between;
-    align-items: center;
     gap: 15px;
 }
 
@@ -53,6 +50,9 @@ footer,
 header .container {
     padding: 5px 20px;
     margin-top: 10px;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .logo {
@@ -83,7 +83,9 @@ header .container {
 }
 
 .hero .container {
-    flex-wrap: wrap-reverse;
+    flex-flow: row wrap-reverse;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .hero .container,
@@ -156,6 +158,12 @@ button:hover {
     transition: ease-in-out 0.3s;
 }
 
+.main .container {
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+}
+
 .main h2 {
     font-size: 2.25rem;
     color: #1F2937;
@@ -215,10 +223,17 @@ button:hover {
 
 .quote .container {
     padding: 100px 50px;
+    flex-direction: column;
+    align-items: flex-start;
 }
 
 .quote h3 {
     font-size: 2.25rem;
     font-weight: 300;
     color: #1F2937;
+    margin-bottom: 0;
+}
+
+.quote p {
+    margin: 0 0 0 auto;
 }

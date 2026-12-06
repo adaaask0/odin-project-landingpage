@@ -70,7 +70,7 @@ header .container {
 }
 
 .logo-txt {
-    font-size: 24px;
+    font-size: 1.5rem;
 }
 
 .nav {
@@ -129,12 +129,12 @@ header .container {
 }
 
 .hero-heading {
-    font-size: 48px;
+    font-size: 3rem;
     font-weight: 900;
 }
 
 .hero-content p {
-    font-size: 18px;
+    font-size: 1.125rem;
     color: #E5E7EB;
 }
 
@@ -153,12 +153,8 @@ button:hover {
     transition: ease-in-out 0.3s;
 }
 
-.main .container {
-    display: block;
-}
-
 .main h2 {
-    font-size: 36px;
+    font-size: 2.25rem;
     color: #1F2937;
     font-weight: 900;
     text-align: center;
@@ -207,4 +203,19 @@ button:hover {
 
 .card a {
     margin-top: auto;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    font-style: italic;
+}
+
+.quote .container {
+    padding: 100px 50px;
+}
+
+.quote h3 {
+    font-size: 2.25rem;
+    font-weight: 300;
+    color: #1F2937;
 }

@@ -90,7 +90,8 @@ header .container {
 
 .hero .container,
 .main .container,
-.quote .container {
+.quote .container,
+.CTA-banner .container {
     margin-top: 3rem;
     margin-bottom: 3rem;
 }
@@ -244,4 +245,39 @@ button:hover {
 
 .quote p {
     margin: 0 0 0 auto;
+}
+
+.CTA-banner .container {
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    padding: 75px 20px;
+    border-radius: 10px;
+    justify-content: space-evenly;
+}
+
+.CTA-bg {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(10, 30, 60, 0.65), rgba(10, 30, 60, 0.65)),
+        url("./images/ocean.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(1px);
+    z-index: 0;
+}
+
+.CTA-content,
+.CTA-banner button {
+    z-index: 1;
+}
+
+.CTA-content p {
+    margin: 0;
+}
+
+.CTA-heading {
+    font-weight: 900;
+    font-size: 1.2rem;
 }

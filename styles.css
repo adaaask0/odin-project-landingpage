@@ -101,6 +101,12 @@ header .container {
     flex: 1 1 300px;
 }
 
+.hero-standout-text {
+    background: linear-gradient(90deg, #2DD4BF, #38BDF8 50%, #3B82F6);
+    background-clip: text;
+    color: transparent;
+}
+
 .hero-img-container,
 .img-attribute {
     position: relative;
@@ -113,6 +119,7 @@ header .container {
 
 .hero-img {
     width: 100%;
+    border-radius: 10px;
 }
 
 .img-author {
@@ -120,6 +127,11 @@ header .container {
     bottom: 0;
     right: 0;
     padding: 10px;
+    background-color: rgb(31, 41, 55, 0.55);
+    backdrop-filter: blur(4px);
+    border-radius: 0 0 10px 10px;
+    width: 100%;
+    text-align: right;
 }
 
 .img-author p {
@@ -198,14 +210,6 @@ button:hover {
     height: 200px;
     object-fit: cover;
     border-radius: 10px;
-}
-
-.card .img-author {
-    width: 100%;
-    text-align: right;
-    background-color: rgb(31, 41, 55, 0.55);
-    backdrop-filter: blur(4px);
-    border-radius: 0 0 10px 10px;
 }
 
 .card .img-author p,

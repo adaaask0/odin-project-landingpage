@@ -33,3 +33,5 @@ Outside of the standard recommended design, I've also taken my time to explore o
 Lastly, reviewing the `CTA-Banner` section, I felt a solid background was too plain and while the design was not a primary achievement, it gave me the idea of applying a background div to cover the container area using help of online tools to write up the parameter but turned out ok.
 
 So, that's it folks! Onto the next one.
+
+**Disclaimer:** I do not claim ownership of any content used as part of this project, included but not limited to: Logo, Company Name, Image. Any content credit has been applied accordingly. I do not own any copyrights for content used.

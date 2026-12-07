@@ -41,10 +41,10 @@ So, that's it folks! Onto the next one.
 Following credits goes to authors of the images used throughout the website.
 
 ## Ocean + Beach
-Photo by <a href="https://unsplash.com/@sotti?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Shifaaz shamoon</a> on <a href="https://unsplash.com/photos/aerial-photography-of-large-body-of-water-and-shoreline-okVXy9tG3KY?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
+Photo by [Shifaaz Shamoon](https://unsplash.com/@sotti?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/aerial-photography-of-large-body-of-water-and-shoreline-okVXy9tG3KY?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)
 
 ## Sea turtle
-Photo by <a href="https://unsplash.com/@wexor?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Wexor Tmg</a> on <a href="https://unsplash.com/photos/brown-turtle-swimming-underwater-L-2p8fapOA8?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
+Photo by [Wexor Tmg](https://unsplash.com/@wexor?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/brown-turtle-swimming-underwater-L-2p8fapOA8?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)
 
 ## Clownfish (Nemo)
 Photo by [David Clode](https://unsplash.com/@davidclode?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/clown-fish-in-purple-and-white-coral-reef-Gv-Cx3_clZ4?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)

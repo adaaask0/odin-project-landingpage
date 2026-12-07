@@ -266,6 +266,11 @@ button:hover {
     color: #F9FAF8;
 }
 
+.CTA-banner .img-author a:hover {
+    color:#3882F6;
+    transition: ease-in-out 0.3s;
+}
+
 .CTA-bg {
     position: absolute;
     inset: 0;
@@ -292,7 +297,6 @@ button:hover {
     margin: 0;
 }
 
-.CTA-btn {}
 
 footer {
     display: flex;

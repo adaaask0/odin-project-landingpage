@@ -38,3 +38,19 @@ Font size: `36px`
 Color: `#1F2937`
 Weight: `300`
 Font style: `italic`
+
+# Outcomes
+
+This was very interesting and fun to design. Overall, I spent majority of a single weekend to work through this design and to achieve this result.
+
+I have went with a random theme of `Ocean Blue` charity website as the recommended cosmetics gave the impression that it would work really well in a ocean/aquatic webpage use.
+
+I believe there are certainly areas to improvement in my writing practice and git commits as I often find myself diving deeper into multiple section - being perfectionists and all - and so that's more of a self-reflective criticism.
+
+Particularly challenging was the design and logic of the flexbox and so, I had to navigate through these CSS parameters few times to reach the desired outcome, or simply, just play around with it more to understand it.
+
+Outside of the standard recommended design, I've also taken my time to explore other areas of CSS, like the possibility for `linear-gradient` in my hero section. Also, having a way to figure out how I can set the photo credit to rest and remain fixed to the image using the `relative` and `absolute` properties. More interestingly, it was trying to figure out how to ensure text is visible despite the number of different background colours used on images. To overcome this, I have applied the `filter: blur()` declaration to create this neat backdrop instead of a solid color.
+
+Lastly, reviewing the `CTA-Banner` section, I felt a solid background was too plain and while the design was not a primary achievement, it gave me the idea of applying a background div to cover the container area using help of online tools to write up the parameter but turned out ok.
+
+So, that's it folks! Onto the next one.

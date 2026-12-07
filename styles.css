@@ -38,6 +38,7 @@ button {
     margin: 0 auto;
     display: flex;
     gap: 15px;
+    padding: 0 10px;
 }
 
 header,
@@ -246,13 +247,21 @@ button:hover {
     margin: 0 0 0 auto;
 }
 
+.CTA-banner {
+    padding: 0 10px;
+}
+
 .CTA-banner .container {
     position: relative;
     overflow: hidden;
-    color: #fff;
     padding: 75px 20px;
     border-radius: 10px;
     justify-content: space-evenly;
+}
+
+.CTA-banner .container,
+.CTA-banner a {
+    color: #F9FAF8;
 }
 
 .CTA-bg {
@@ -268,12 +277,8 @@ button:hover {
 }
 
 .CTA-content,
-.CTA-banner button {
+.CTA-btn {
     z-index: 1;
-}
-
-.CTA-content p {
-    margin: 0;
 }
 
 .CTA-heading {
@@ -281,12 +286,19 @@ button:hover {
     font-size: 1.2rem;
 }
 
+.CTA-content p {
+    margin: 0;
+}
+
+.CTA-btn {}
+
 footer {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: 10px;
+    text-align: center;
 }
 
 .disclaimer {

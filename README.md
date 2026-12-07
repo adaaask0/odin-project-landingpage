@@ -5,7 +5,7 @@ The following guidelines were presented as per [Landing Page Layout](./images/la
 
 ## Cosmetic guidelines
 
-| Variables | Guidelines |
+| Property | Declarations |
 |-----------|------------|
 | Font      | Roboto     |
 | Dark background color (header, hero section and footer) | Color:` #1F2937` |
@@ -22,7 +22,7 @@ This was very interesting and fun to design. To apply the learning into an actua
 
 I have went with a random theme of `Ocean Blue` charity website as the recommended cosmetics gave the impression that it would work really well in a ocean/aquatic webpage use.
 
-I believe there are certainly areas to improvement in my writing practice and git commits as I often find myself diving deeper into multiple section - being perfectionists and all - and so that's more of a self-reflective criticism.
+I believe there are certainly areas to improvement in my writing practice and git commits as I often find myself diving deeper into multiple section - being perfectionists and all - and so that's more of a self-reflective criticism. To add to that, I believe I may also need to apply more comments in the CSS so that I can segregate and mark areas more clearly which would allow for better navigation and clarity around wondering of `why was this done`.
 
 Particularly challenging was the design and logic of the flexbox and so, I had to navigate through these CSS parameters few times to reach the desired outcome, or simply, just play around with it more to understand it.
 
@@ -35,3 +35,25 @@ Lastly, reviewing the `CTA-Banner` section, I felt a solid background was too pl
 So, that's it folks! Onto the next one.
 
 **Disclaimer:** I do not claim ownership of any content used as part of this project, included but not limited to: Logo, Company Name, Image. Any content credit has been applied accordingly. I do not own any copyrights for content used.
+
+# Credits
+
+Following credits goes to authors of the images used throughout the website.
+
+## Ocean + Beach
+Photo by <a href="https://unsplash.com/@sotti?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Shifaaz shamoon</a> on <a href="https://unsplash.com/photos/aerial-photography-of-large-body-of-water-and-shoreline-okVXy9tG3KY?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
+
+## Sea turtle
+Photo by <a href="https://unsplash.com/@wexor?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Wexor Tmg</a> on <a href="https://unsplash.com/photos/brown-turtle-swimming-underwater-L-2p8fapOA8?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
+
+## Clownfish (Nemo)
+Photo by [David Clode](https://unsplash.com/@davidclode?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/clown-fish-in-purple-and-white-coral-reef-Gv-Cx3_clZ4?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)
+
+## Whale
+Photo by [Chinh Le Duc](https://unsplash.com/@mero_dnt?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/a-humpback-whale-swims-under-the-surface-of-the-water-8t9uyncwnHc?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)
+
+## Jellyfish
+Photo by [Kiara Sztankovics](https://unsplash.com/@sztankovics?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/jellyfish-closeup-photography-49CYcekJivo?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)
+
+## Sea Lion
+Photo by [Roy Rashti](https://unsplash.com/@rashti?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/a-seal-laying-on-top-of-snow-covered-ground-CyG_cq8hNug?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)

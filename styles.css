@@ -130,10 +130,12 @@ header .container {
     text-align: right;
 }
 
-.img-author p {
+.img-author p,
+.img-author a {
     font-size: 0.6rem;
     font-style: italic;
     margin: 0;
+    color: #E5E7EB;
 }
 
 .hero-heading,
@@ -147,7 +149,8 @@ header .container {
     font-weight: 900;
 }
 
-.hero-content p {
+.hero-content p,
+.hero-btn {
     font-size: 1.125rem;
     color: #E5E7EB;
 }
@@ -206,11 +209,6 @@ button:hover {
     height: 200px;
     object-fit: cover;
     border-radius: 10px;
-}
-
-.card .img-author p,
-.card .img-author a {
-    color: #E5E7EB;
 }
 
 .card a {

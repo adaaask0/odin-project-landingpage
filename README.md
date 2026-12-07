@@ -42,24 +42,30 @@ Following credits goes to authors of the images used throughout the website.
 
 ## Ocean + Beach
 [See image](./images/ocean.jpg)
+
 Photo by [Shifaaz Shamoon](https://unsplash.com/@sotti?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/aerial-photography-of-large-body-of-water-and-shoreline-okVXy9tG3KY?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)
 
 ## Sea turtle
 [See image](./images/sea-turtle.jpg)
+
 Photo by [Wexor Tmg](https://unsplash.com/@wexor?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/brown-turtle-swimming-underwater-L-2p8fapOA8?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)
 
 ## Clownfish (Nemo)
 [See image](./images/nemo.jpg)
+
 Photo by [David Clode](https://unsplash.com/@davidclode?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/clown-fish-in-purple-and-white-coral-reef-Gv-Cx3_clZ4?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)
 
 ## Whale
 [See image](./images/whale.jpg)
+
 Photo by [Chinh Le Duc](https://unsplash.com/@mero_dnt?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/a-humpback-whale-swims-under-the-surface-of-the-water-8t9uyncwnHc?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)
 
 ## Jellyfish
 [See image](./images/jellyfish.jpg)
+
 Photo by [Kiara Sztankovics](https://unsplash.com/@sztankovics?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/jellyfish-closeup-photography-49CYcekJivo?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)
 
 ## Sea Lion
 [See image](./images/sea-lion.jpg)
+
 Photo by [Roy Rashti](https://unsplash.com/@rashti?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/a-seal-laying-on-top-of-snow-covered-ground-CyG_cq8hNug?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)

@@ -18,7 +18,7 @@ The following guidelines were presented as per [Landing Page Layout](./images/la
 
 # Outcomes
 
-This was very interesting and fun to design. Overall, I spent majority of a single weekend to work through this design and to achieve this result.
+This was very interesting and fun to design. To apply the learning into an actual design. Overall, I spent majority of a single weekend to work through this design and to achieve the results - little longer than anticipated considering I wanted to apply actual content so used some AI for content generation and of course, images from the web to which I had to apply the author credits too.
 
 I have went with a random theme of `Ocean Blue` charity website as the recommended cosmetics gave the impression that it would work really well in a ocean/aquatic webpage use.
 

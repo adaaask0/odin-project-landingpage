@@ -17,7 +17,7 @@ body {
 }
 
 a:hover {
-    color:#4e91ee;
+    color:#3882F6;
     transition: ease-in-out 0.3s;
 }
 
@@ -29,8 +29,8 @@ button {
 
 .nav a:hover,
 .hero a:hover {
-    color:#4e91ee;
-    transition: ease-in-out 0.2s;
+    color:#3882F6;
+    transition: ease-in-out 0.3s;
 }
 
 .container {
@@ -165,8 +165,7 @@ button {
 }
 
 button:hover {
-    background-color:#4e91ee;
-    transform: scale(1.03);
+    background-color:#2368d9;
     transition: ease-in-out 0.3s;
 }
 
@@ -213,6 +212,11 @@ button:hover {
 
 .card a {
     margin-top: auto;
+}
+
+.card a:hover {
+    color:#3882F6;
+    transition: ease-in-out 0.3s;
 }
 
 .quote {
@@ -297,6 +301,20 @@ footer {
     align-items: center;
     padding: 10px;
     text-align: center;
+}
+
+.createdBy {
+    margin: 0;
+    font-size: 0.6rem;
+}
+
+.createdBy a {
+    color:#E5E7EB;
+}
+
+.createdBy a:hover {
+    color:#3882F6;
+    animation: ease-in-out 0.3s;
 }
 
 .disclaimer {

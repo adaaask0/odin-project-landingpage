@@ -16,7 +16,7 @@ The following guidelines were presented as per [Landing Page Layout](./images/la
 | Information heading | Font size: `36px` Color: `#1F2937` Weight: `900` |
 | Quote | Background color:` #E5E7EB` Font size: `36px` Color: `#1F2937` Weight: `300` Font style: `italic` |
 
-# Retrospective / Lessons Learned
+# Lessons Learned
 
 This was very interesting and fun to design. To apply the learning into an actual design. Overall, I spent majority of a single weekend to work through this design and to achieve the results - little longer than anticipated considering I wanted to apply actual content so used some AI for content generation and of course, images from the web to which I had to apply the author credits too.
 
